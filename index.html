@@ -8,10 +8,10 @@
 <meta property="og:type" content="article">
 <meta property="og:url" content="https://artemtrofymenko.github.io/open-source-record/">
 <meta property="og:site_name" content="Artem Trofymenko">
-<meta property="og:image" content="https://artemtrofymenko.github.io/open-source-record/og-20261106.png">
+<meta property="og:image" content="https://artemtrofymenko.github.io/open-source-record/og-20261116.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="Every merge, measured - 59 PRs merged, 16 issues filed, 22 PRs reviewed, 0 reverted">
+<meta property="og:image:alt" content="Every merge, measured - 63 PRs merged, 17 issues filed, 29 PRs reviewed, 0 reverted">
 <meta name="twitter:card" content="summary_large_image">
 <meta property="og:title" content="Every Merge, Measured">
 <meta property="og:description" content="Merged pull requests in a public repo I don't own. Every claim links to the thread where you can check it.">
@@ -281,15 +281,15 @@ footer a { color: var(--accent); }
   <header class="masthead">
     <p class="eyebrow">Open-source contribution record · career-ops</p>
     <h1>Every merge,<br><em>measured</em></h1>
-    <p class="standfirst">Eleven weeks of work, 18 August to 6 November 2026, in a public repository I do not own &mdash; over 80,000 stars, over 14,000 forks, seven months old. Every claim below links to the thread where you can check it, including the ones where the measurement went against me.</p>
+    <p class="standfirst">Thirteen weeks of work, 18 August to 16 November 2026, in a public repository I do not own &mdash; over 83,000 stars, over 15,000 forks, seven months old. Every claim below links to the thread where you can check it, including the ones where the measurement went against me.</p>
   </header>
 
   <div class="figures">
-    <div class="fig"><b>59</b><span>PRs merged</span></div>
-    <div class="fig"><b>16</b><span>issues filed, 14 resolved</span></div>
-    <div class="fig"><b>22</b><span>PRs reviewed</span></div>
+    <div class="fig"><b>63</b><span>PRs merged</span></div>
+    <div class="fig"><b>17</b><span>issues filed, 14 resolved</span></div>
+    <div class="fig"><b>29</b><span>PRs reviewed</span></div>
     <div class="fig"><b>0</b><span>reverted</span></div>
-    <div class="fig"><b>13th</b><span>of 612 contributors by commits</span></div>
+    <div class="fig"><b>13th</b><span>of 651 contributors by commits</span></div>
   </div>
 
   <section class="col">
@@ -389,6 +389,16 @@ footer a { color: var(--accent); }
     </div>
 
     <div class="quote">
+      <p>“Keeping it quiet when the board ends on its own, when a probe is cut, or when the last page fails is <b>what makes the warning worth reading</b>.”</p>
+      <cite><a href="https://github.com/career-ops-hq/career-ops/pull/6433">PR #6433</a> · a job board cut short without a word</cite>
+    </div>
+
+    <div class="quote">
+      <p>“What I value most is <b>the version ladder</b>.”</p>
+      <cite><a href="https://github.com/career-ops-hq/career-ops/pull/6688">PR #6688</a> · a CLI flag that older builds reject</cite>
+    </div>
+
+    <div class="quote">
       <p>“Two of them won't appear in the changelog at all, because a test or a refactor doesn't generate a line: Artem wrote the guard that stops a test suite from sitting somewhere nothing runs it. Both are <b>the kind of work that only shows up when it's missing</b>.”</p>
       <cite>Release announcement, career-ops v1.31.0</cite>
     </div>
@@ -422,8 +432,8 @@ footer a { color: var(--accent); }
   </section>
 
   <section>
-    <h2>The fifty-nine</h2>
-    <p class="sect-note">18 August – 6 November 2026 · grouped by what was wrong · nine of them credited in the <a href="https://github.com/career-ops-hq/career-ops/releases/tag/career-ops-v1.38.0">v1.38.0 release notes</a>, nineteen in <a href="https://github.com/career-ops-hq/career-ops/releases/tag/career-ops-v1.39.0">v1.39.0</a></p>
+    <h2>The sixty-three</h2>
+    <p class="sect-note">18 August – 10 November 2026 · grouped by what was wrong · nine of them credited in the <a href="https://github.com/career-ops-hq/career-ops/releases/tag/career-ops-v1.38.0">v1.38.0 release notes</a>, nineteen in <a href="https://github.com/career-ops-hq/career-ops/releases/tag/career-ops-v1.39.0">v1.39.0</a>, six in <a href="https://github.com/career-ops-hq/career-ops/releases/tag/career-ops-v1.40.0">v1.40.0</a></p>
     <div class="data-wrap">
       <table>
         <thead>
@@ -452,11 +462,13 @@ footer a { color: var(--accent); }
           <tr><td class="ref"><a href="https://github.com/career-ops-hq/career-ops/pull/2702">#2702</a></td><td>Detection</td><td class="what">Concurrent openings misreported as reposts</td></tr>
           <tr><td class="ref"><a href="https://github.com/career-ops-hq/career-ops/pull/3171">#3171</a></td><td>Detection</td><td class="what">Multi-employer job boards skipped correctly</td></tr>
           <tr><td class="ref"><a href="https://github.com/career-ops-hq/career-ops/pull/6528">#6528</a></td><td>Detection</td><td class="what">“Acme Widgets” and “Acme Widgets, APC” on one role were never flagged as a likely duplicate</td></tr>
+          <tr><td class="ref"><a href="https://github.com/career-ops-hq/career-ops/pull/6786">#6786</a></td><td>Detection</td><td class="what">A plugin pin tagged after its latest release was called stale, and the advice was to move it back</td></tr>
           <tr><td class="ref"><a href="https://github.com/career-ops-hq/career-ops/pull/3804">#3804</a></td><td>Discovery</td><td class="what">48 of a user's 62 BambooHR companies reported as “unknown, re-run” when the redirect was already the answer</td></tr>
           <tr><td class="ref"><a href="https://github.com/career-ops-hq/career-ops/pull/4559">#4559</a></td><td>Discovery</td><td class="what">An Avature board where every scan stopped with “no article could be parsed”</td></tr>
           <tr><td class="ref"><a href="https://github.com/career-ops-hq/career-ops/pull/6393">#6393</a></td><td>Discovery</td><td class="what">Example boards that had moved or gone empty, repointed with a note on where each one went</td></tr>
           <tr><td class="ref"><a href="https://github.com/career-ops-hq/career-ops/pull/6394">#6394</a></td><td>Discovery</td><td class="what">Careers sites on Factorial's ATS fell back to a web search; now read whole in one request</td></tr>
           <tr><td class="ref"><a href="https://github.com/career-ops-hq/career-ops/pull/6406">#6406</a></td><td>Discovery</td><td class="what">An old pinned posting stopped the Getro walk before the newer postings behind it</td></tr>
+          <tr><td class="ref"><a href="https://github.com/career-ops-hq/career-ops/pull/6392">#6392</a></td><td>Discovery</td><td class="what">Remote's postings reached a scan only through job boards that re-list them; its own board is now read in one request</td></tr>
           <tr><td class="ref"><a href="https://github.com/career-ops-hq/career-ops/pull/2885">#2885</a></td><td>Liveness</td><td class="what">One dead host stopped poisoning every verdict</td></tr>
           <tr><td class="ref"><a href="https://github.com/career-ops-hq/career-ops/pull/2884">#2884</a></td><td>Liveness</td><td class="what">Postings inside same-origin frames now seen</td></tr>
           <tr><td class="ref"><a href="https://github.com/career-ops-hq/career-ops/pull/4284">#4284</a></td><td>Reliability</td><td class="what">Large Lever boards timed out at the 10 s default; now 30 s, measured on a 42.8 MB board</td></tr>
@@ -469,6 +481,7 @@ footer a { color: var(--accent); }
           <tr><td class="ref"><a href="https://github.com/career-ops-hq/career-ops/pull/5812">#5812</a></td><td>Diagnostics</td><td class="what">A suite killed for time was reported as “exit ?”</td></tr>
           <tr><td class="ref"><a href="https://github.com/career-ops-hq/career-ops/pull/5982">#5982</a></td><td>Diagnostics</td><td class="what">A writer timeout always read “hung”; it now says whether the writer was still starting, had exited, or was running</td></tr>
           <tr><td class="ref"><a href="https://github.com/career-ops-hq/career-ops/pull/6306">#6306</a></td><td>Diagnostics</td><td class="what">A failed batch test gave a count, not the state file showing which row was extra</td></tr>
+          <tr><td class="ref"><a href="https://github.com/career-ops-hq/career-ops/pull/6433">#6433</a></td><td>Diagnostics</td><td class="what">A Getro board cut at its page cap read the same as one that ended there; the scan now says “800 of 2421 jobs”</td></tr>
           <tr><td class="ref"><a href="https://github.com/career-ops-hq/career-ops/pull/2956">#2956</a></td><td>Filtering</td><td class="what">An allow-list could discard a hard block</td></tr>
           <tr><td class="ref"><a href="https://github.com/career-ops-hq/career-ops/pull/3051">#3051</a></td><td>Filtering</td><td class="what">Matched the support role, not the whole domain</td></tr>
           <tr><td class="ref"><a href="https://github.com/career-ops-hq/career-ops/pull/4806">#4806</a></td><td>Filtering</td><td class="what">A Workable posting open in four countries kept only the first, so a UK block dropped it</td></tr>
@@ -486,6 +499,7 @@ footer a { color: var(--accent); }
           <tr><td class="ref"><a href="https://github.com/career-ops-hq/career-ops/pull/4779">#4779</a></td><td>Agent docs</td><td class="what">Agent instructions that contradicted the code, and a docs guard that failed on CLI-only installs</td></tr>
           <tr><td class="ref"><a href="https://github.com/career-ops-hq/career-ops/pull/6307">#6307</a></td><td>Docs</td><td class="what">The scan-run log was documented with 15 of its 19 columns; a test now ties the list to the code</td></tr>
           <tr><td class="ref"><a href="https://github.com/career-ops-hq/career-ops/pull/6368">#6368</a></td><td>Docs</td><td class="what">The JD-archive check's docs left out the tracker join that decides whether a miss fails the run</td></tr>
+          <tr><td class="ref"><a href="https://github.com/career-ops-hq/career-ops/pull/6688">#6688</a></td><td>Docs</td><td class="what">The documented Pi command used a flag that Pi builds before 0.79.0 reject as an unknown option</td></tr>
           <tr><td class="ref"><a href="https://github.com/career-ops-hq/career-ops/pull/6304">#6304</a></td><td>Dashboard</td><td class="what">Hired rows sorted below Rejected and Discarded in the grouped view</td></tr>
           <tr><td class="ref"><a href="https://github.com/career-ops-hq/career-ops/pull/6367">#6367</a></td><td>Dashboard</td><td class="what">A long TL;DR was cut at 120 bytes, so Cyrillic or Chinese text ended in a broken character</td></tr>
           <tr><td class="ref"><a href="https://github.com/career-ops-hq/career-ops/pull/6445">#6445</a></td><td>Translation</td><td class="what">Ukrainian interview modes: plain wording, and the same word for AI as the rest of the Ukrainian modes</td></tr>
@@ -504,11 +518,12 @@ footer a { color: var(--accent); }
     <h2>Work that isn't a pull request</h2>
     <p class="sect-note">Reviews, and the measurements that changed a decision</p>
     <div class="col">
-      <p>Twenty-two pull requests reviewed so far, twenty-one of them since merged. Three where a measurement changed the outcome:</p>
+      <p>Twenty-nine pull requests reviewed so far, twenty-seven of them since merged. Three where a measurement changed the outcome:</p>
       <p>On <a href="https://github.com/career-ops-hq/career-ops/issues/3247">#3247</a> the reporter had ruled out the better of two fixes on a premise that turned out to be false — the test runner already did what they believed it could not. I posted the measurement and left the pull request to them. The maintainer changed the decision; they built it and cited the measurement by name.</p>
       <p>On <a href="https://github.com/career-ops-hq/career-ops/pull/2983">#2983</a> someone moved a guard I had written into shared code and said the behaviour was unchanged. I compared old against new across nineteen documented edge cases — identical on all nineteen — which is what made it a same-day merge.</p>
       <p>On <a href="https://github.com/career-ops-hq/career-ops/pull/3607">#3607</a> a change was justified by a claim about Windows filesystem timing. I measured it: directory timestamps resolve at about a millisecond, three orders of magnitude finer than the change assumed. The fix is still reasonable; the sentence explaining it was not.</p>
       <p>And one where the measurement was simply the missing piece. The author of <a href="https://github.com/career-ops-hq/career-ops/pull/5712">#5712</a> listed Windows as not verified, so I ran the change there end to end, junctions and a real package install included. The maintainer's review opened by noting that it <a href="https://github.com/career-ops-hq/career-ops/pull/5712#pullrequestreview-5637403607">already had a Windows test run</a> from another contributor. I ran it again on the next head, with a slow install racing a second session, and the next review said that run <a href="https://github.com/career-ops-hq/career-ops/pull/5712#pullrequestreview-5656202107">“helped a lot”</a>.</p>
+      <p>Sometimes the review carries the fix. <a href="https://github.com/career-ops-hq/career-ops/pull/7074">#7074</a> made a CV importer group each job's title, dates and bullets under it, and in doing so turned an indented sub-bullet into an entry of its own. I imported synthetic CVs before and after, found that and a second case, and posted a five-line patch that kept the author's tests green. The author applied it within the hour, and the maintainer's merge note thanked them for <a href="https://github.com/career-ops-hq/career-ops/pull/7074#issuecomment-6913152872">“taking the Windows check and the patch from the thread on board so quickly”</a>.</p>
     </div>
   </section>
 
@@ -554,8 +569,8 @@ footer a { color: var(--accent); }
 
   <footer>
     Artem Trofymenko · github.com/artemtrofymenko<br>
-    Repository: <a href="https://github.com/career-ops-hq/career-ops">career-ops-hq/career-ops</a> — open source, MIT, 612 contributors<br>
-    Every number here is reproducible from the linked threads. Last checked 6 November 2026.
+    Repository: <a href="https://github.com/career-ops-hq/career-ops">career-ops-hq/career-ops</a> — open source, MIT, 651 contributors<br>
+    Every number here is reproducible from the linked threads. Last checked 16 November 2026.
   </footer>
 
 </div>
