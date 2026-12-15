@@ -8,10 +8,10 @@
 <meta property="og:type" content="article">
 <meta property="og:url" content="https://artemtrofymenko.github.io/open-source-record/">
 <meta property="og:site_name" content="Artem Trofymenko">
-<meta property="og:image" content="https://artemtrofymenko.github.io/open-source-record/og-20261201.png">
+<meta property="og:image" content="https://artemtrofymenko.github.io/open-source-record/og-20261215.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="Every merge, measured - 77 PRs merged, 18 issues filed, 31 PRs reviewed, 0 reverted">
+<meta property="og:image:alt" content="Every merge, measured - 85 PRs merged, 19 issues filed, 31 PRs reviewed, 0 reverted">
 <meta name="twitter:card" content="summary_large_image">
 <meta property="og:title" content="Every Merge, Measured">
 <meta property="og:description" content="Merged pull requests in a public repo I don't own. Every claim links to the thread where you can check it.">
@@ -281,15 +281,15 @@ footer a { color: var(--accent); }
   <header class="masthead">
     <p class="eyebrow">Open-source contribution record · career-ops</p>
     <h1>Every merge,<br><em>measured</em></h1>
-    <p class="standfirst">Fifteen weeks of work, 18 August to 1 December 2026, in a public repository I do not own &mdash; over 85,000 stars, over 15,000 forks, nearly eight months old. Every claim below links to the thread where you can check it, including the ones where the measurement went against me.</p>
+    <p class="standfirst">Seventeen weeks of work, 18 August to 15 December 2026, in a public repository I do not own &mdash; over 88,000 stars, over 16,000 forks, eight months old. Every claim below links to the thread where you can check it, including the ones where the measurement went against me.</p>
   </header>
 
   <div class="figures">
-    <div class="fig"><b>77</b><span>PRs merged</span></div>
-    <div class="fig"><b>18</b><span>issues filed, 16 resolved</span></div>
+    <div class="fig"><b>85</b><span>PRs merged</span></div>
+    <div class="fig"><b>19</b><span>issues filed, 17 resolved</span></div>
     <div class="fig"><b>31</b><span>PRs reviewed</span></div>
     <div class="fig"><b>0</b><span>reverted</span></div>
-    <div class="fig"><b>12th</b><span>of 718 contributors by commits</span></div>
+    <div class="fig"><b>11th</b><span>of 767 contributors by commits</span></div>
   </div>
 
   <section class="col">
@@ -414,6 +414,21 @@ footer a { color: var(--accent); }
     </div>
 
     <div class="quote">
+      <p>“The import-graph test is the part I value most: <b>it keeps that split from quietly coming back</b>.”</p>
+      <cite><a href="https://github.com/career-ops-hq/career-ops/pull/8907#issuecomment-7635212578">PR #8907</a> · a URL key that loaded a file reader</cite>
+    </div>
+
+    <div class="quote">
+      <p>“Keeping only the filter fields required is <b>the right line between strict and brittle</b>.”</p>
+      <cite><a href="https://github.com/career-ops-hq/career-ops/pull/9024#issuecomment-7643024982">PR #9024</a> · a board that lists no keyword languages</cite>
+    </div>
+
+    <div class="quote">
+      <p>“The look-alike host in the test is the part I appreciated most: … the suffix match is <b>pinned at the label boundary and not just at the happy path</b>.”</p>
+      <cite><a href="https://github.com/career-ops-hq/career-ops/pull/8864#issuecomment-7661292966">PR #8864</a> · a job board’s copy taken for the employer’s posting</cite>
+    </div>
+
+    <div class="quote">
       <p>“Two of them won't appear in the changelog at all, because a test or a refactor doesn't generate a line: Artem wrote the guard that stops a test suite from sitting somewhere nothing runs it. Both are <b>the kind of work that only shows up when it's missing</b>.”</p>
       <cite>Release announcement, career-ops v1.31.0</cite>
     </div>
@@ -457,8 +472,8 @@ footer a { color: var(--accent); }
   </section>
 
   <section>
-    <h2>The seventy-seven</h2>
-    <p class="sect-note">18 August – 30 November 2026 · grouped by what was wrong · nine of them credited in the <a href="https://github.com/career-ops-hq/career-ops/releases/tag/career-ops-v1.38.0">v1.38.0 release notes</a>, nineteen in <a href="https://github.com/career-ops-hq/career-ops/releases/tag/career-ops-v1.39.0">v1.39.0</a>, six in <a href="https://github.com/career-ops-hq/career-ops/releases/tag/career-ops-v1.40.0">v1.40.0</a></p>
+    <h2>The eighty-five</h2>
+    <p class="sect-note">18 August – 12 December 2026 · grouped by what was wrong · nine of them credited in the <a href="https://github.com/career-ops-hq/career-ops/releases/tag/career-ops-v1.38.0">v1.38.0 release notes</a>, nineteen in <a href="https://github.com/career-ops-hq/career-ops/releases/tag/career-ops-v1.39.0">v1.39.0</a>, six in <a href="https://github.com/career-ops-hq/career-ops/releases/tag/career-ops-v1.40.0">v1.40.0</a>, fifteen in <a href="https://github.com/career-ops-hq/career-ops/releases/tag/career-ops-v1.41.0">v1.41.0</a></p>
     <div class="data-wrap">
       <table>
         <thead>
@@ -495,12 +510,17 @@ footer a { color: var(--accent); }
           <tr><td class="ref"><a href="https://github.com/career-ops-hq/career-ops/pull/3171">#3171</a></td><td>Detection</td><td class="what">Multi-employer job boards skipped correctly</td></tr>
           <tr><td class="ref"><a href="https://github.com/career-ops-hq/career-ops/pull/6528">#6528</a></td><td>Detection</td><td class="what">“Acme Widgets” and “Acme Widgets, APC” on one role were never flagged as a likely duplicate</td></tr>
           <tr><td class="ref"><a href="https://github.com/career-ops-hq/career-ops/pull/6786">#6786</a></td><td>Detection</td><td class="what">A plugin pin tagged after its latest release was called stale, and the advice was to move it back</td></tr>
+          <tr><td class="ref"><a href="https://github.com/career-ops-hq/career-ops/pull/8864">#8864</a></td><td>Detection</td><td class="what">A job board’s copy of a posting (Arbeitsagentur, Welcome to the Jungle) passed for the employer’s own, so the check never looked at the employer’s board</td></tr>
           <tr><td class="ref"><a href="https://github.com/career-ops-hq/career-ops/pull/3804">#3804</a></td><td>Discovery</td><td class="what">48 of a user's 62 BambooHR companies reported as “unknown, re-run” when the redirect was already the answer</td></tr>
           <tr><td class="ref"><a href="https://github.com/career-ops-hq/career-ops/pull/4559">#4559</a></td><td>Discovery</td><td class="what">An Avature board where every scan stopped with “no article could be parsed”</td></tr>
           <tr><td class="ref"><a href="https://github.com/career-ops-hq/career-ops/pull/6393">#6393</a></td><td>Discovery</td><td class="what">Example boards that had moved or gone empty, repointed with a note on where each one went</td></tr>
           <tr><td class="ref"><a href="https://github.com/career-ops-hq/career-ops/pull/6394">#6394</a></td><td>Discovery</td><td class="what">Careers sites on Factorial's ATS fell back to a web search; now read whole in one request</td></tr>
           <tr><td class="ref"><a href="https://github.com/career-ops-hq/career-ops/pull/6406">#6406</a></td><td>Discovery</td><td class="what">An old pinned posting stopped the Getro walk before the newer postings behind it</td></tr>
           <tr><td class="ref"><a href="https://github.com/career-ops-hq/career-ops/pull/6392">#6392</a></td><td>Discovery</td><td class="what">Remote's postings reached a scan only through job boards that re-list them; its own board is now read in one request</td></tr>
+          <tr><td class="ref"><a href="https://github.com/career-ops-hq/career-ops/pull/9024">#9024</a></td><td>Discovery</td><td class="what">A SuccessFactors board that lists no keyword languages failed with a “protocol changed?” error; it is now read in full</td></tr>
+          <tr><td class="ref"><a href="https://github.com/career-ops-hq/career-ops/pull/8630">#8630</a></td><td>Discovery</td><td class="what">OpenAI, Twilio, Talkdesk and Make.com were reached only through a web search; the example file now reads their public boards</td></tr>
+          <tr><td class="ref"><a href="https://github.com/career-ops-hq/career-ops/pull/8808">#8808</a></td><td>Discovery</td><td class="what">Bosch was reached only through a web search; its SmartRecruiters board of about 5,100 postings is now read past the 50-page cap</td></tr>
+          <tr><td class="ref"><a href="https://github.com/career-ops-hq/career-ops/pull/8813">#8813</a></td><td>Discovery</td><td class="what">Two example entries had stopped returning postings: one now reads the Ashby board its careers page uses, the other is off while its board answers 404</td></tr>
           <tr><td class="ref"><a href="https://github.com/career-ops-hq/career-ops/pull/2885">#2885</a></td><td>Liveness</td><td class="what">One dead host stopped poisoning every verdict</td></tr>
           <tr><td class="ref"><a href="https://github.com/career-ops-hq/career-ops/pull/2884">#2884</a></td><td>Liveness</td><td class="what">Postings inside same-origin frames now seen</td></tr>
           <tr><td class="ref"><a href="https://github.com/career-ops-hq/career-ops/pull/4284">#4284</a></td><td>Reliability</td><td class="what">Large Lever boards timed out at the 10 s default; now 30 s, measured on a 42.8 MB board</td></tr>
@@ -509,6 +529,8 @@ footer a { color: var(--accent); }
           <tr><td class="ref"><a href="https://github.com/career-ops-hq/career-ops/pull/6005">#6005</a></td><td>Reliability</td><td class="what">undici moved from 6 to 7 with every proxied request still on a CONNECT tunnel, after three bumps to 8 broke the proxy test</td></tr>
           <tr><td class="ref"><a href="https://github.com/career-ops-hq/career-ops/pull/7987">#7987</a></td><td>Reliability</td><td class="what">A missing Poppler made a PDF check throw instead of skip; every tool check must now name a registered tool</td></tr>
           <tr><td class="ref"><a href="https://github.com/career-ops-hq/career-ops/pull/7184">#7184</a></td><td>Reliability</td><td class="what">A web test failed instead of skipping on a Node that cannot strip types</td></tr>
+          <tr><td class="ref"><a href="https://github.com/career-ops-hq/career-ops/pull/8760">#8760</a></td><td>Reliability</td><td class="what">A resumed full scan continued a shuffled sweep at an offset into a different board order; it now refuses that checkpoint</td></tr>
+          <tr><td class="ref"><a href="https://github.com/career-ops-hq/career-ops/pull/8907">#8907</a></td><td>Reliability</td><td class="what">Keying a Himalayas URL loaded a file-reading module into every provider; the reader now does no I/O, and a test pins the import graph</td></tr>
           <tr><td class="ref"><a href="https://github.com/career-ops-hq/career-ops/pull/4519">#4519</a></td><td>Diagnostics</td><td class="what">A skipped report now says why and how to release it, with the guard left as strict as it was</td></tr>
           <tr><td class="ref"><a href="https://github.com/career-ops-hq/career-ops/pull/5353">#5353</a></td><td>Diagnostics</td><td class="what">On the supported Node floor, a failed suite printed no assertion message</td></tr>
           <tr><td class="ref"><a href="https://github.com/career-ops-hq/career-ops/pull/5517">#5517</a></td><td>Diagnostics</td><td class="what">A Windows-only failure named no case, and a cleanup error replaced its evidence</td></tr>
@@ -517,6 +539,7 @@ footer a { color: var(--accent); }
           <tr><td class="ref"><a href="https://github.com/career-ops-hq/career-ops/pull/6306">#6306</a></td><td>Diagnostics</td><td class="what">A failed batch test gave a count, not the state file showing which row was extra</td></tr>
           <tr><td class="ref"><a href="https://github.com/career-ops-hq/career-ops/pull/6433">#6433</a></td><td>Diagnostics</td><td class="what">A Getro board cut at its page cap read the same as one that ended there; the scan now says “800 of 2421 jobs”</td></tr>
           <tr><td class="ref"><a href="https://github.com/career-ops-hq/career-ops/pull/7991">#7991</a></td><td>Diagnostics</td><td class="what">A data root inside a plugin install gave a blank 500; every page now says why the app stopped</td></tr>
+          <tr><td class="ref"><a href="https://github.com/career-ops-hq/career-ops/pull/8153">#8153</a></td><td>Diagnostics</td><td class="what">Two Gemini batch tiers still named 2.5 models, and the summary left out thought tokens; they now name 3.8-flash and 3.6-flash, and thought tokens are counted</td></tr>
           <tr><td class="ref"><a href="https://github.com/career-ops-hq/career-ops/pull/2956">#2956</a></td><td>Filtering</td><td class="what">An allow-list could discard a hard block</td></tr>
           <tr><td class="ref"><a href="https://github.com/career-ops-hq/career-ops/pull/3051">#3051</a></td><td>Filtering</td><td class="what">Matched the support role, not the whole domain</td></tr>
           <tr><td class="ref"><a href="https://github.com/career-ops-hq/career-ops/pull/4806">#4806</a></td><td>Filtering</td><td class="what">A Workable posting open in four countries kept only the first, so a UK block dropped it</td></tr>
@@ -609,8 +632,8 @@ footer a { color: var(--accent); }
 
   <footer>
     Artem Trofymenko · github.com/artemtrofymenko<br>
-    Repository: <a href="https://github.com/career-ops-hq/career-ops">career-ops-hq/career-ops</a> — open source, MIT, 718 contributors<br>
-    Every number here is reproducible from the linked threads. Last checked 1 December 2026.
+    Repository: <a href="https://github.com/career-ops-hq/career-ops">career-ops-hq/career-ops</a> — open source, MIT, 767 contributors<br>
+    Every number here is reproducible from the linked threads. Last checked 15 December 2026.
   </footer>
 
 </div>
